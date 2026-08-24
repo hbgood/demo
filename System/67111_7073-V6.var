@@ -1,0 +1,196 @@
+STK06 at 0x0000 0001 xxxx.x 0000 to 0000
+STK05 at 0x0001 0001 xxxx.x 0000 to 0000
+STK04 at 0x0002 0001 xxxx.x 0000 to 0000
+STK03 at 0x0003 0001 xxxx.x 0000 to 0000
+STK02 at 0x0004 0001 xxxx.x 0000 to 0000
+STK01 at 0x0005 0001 xxxx.x 0000 to 0000
+STK00 at 0x0006 0001 xxxx.x 0000 to 0000
+Flag1 at 0x0074 0001 xxxx.x 0000 to 0000
+ABuf at 0x0075 0001 xxxx.x 0000 to 0000
+StatusBuf at 0x0076 0001 xxxx.x 0000 to 0000
+AD_Init at 0x0046 0002 xxxx.x 0000 to 0000
+Data_OSADJCR at 0x0077 0001 xxxx.x 0000 to 0000
+ADH_temp at 0x0078 0001 xxxx.x 0000 to 0000
+ADL_temp at 0x0079 0001 xxxx.x 0000 to 0000
+VR_AD at 0x0048 0002 xxxx.x 0000 to 0000
+Last_VR_AD at 0x004A 0002 xxxx.x 0000 to 0000
+VRGradeAD at 0x004C 0002 xxxx.x 0000 to 0000
+Current_grade at 0x007A 0001 xxxx.x 0000 to 0000
+Last_grade at 0x007B 0001 xxxx.x 0000 to 0000
+Current_MainGrade at 0x007C 0001 xxxx.x 0000 to 0000
+Last_MainGrade at 0x007D 0001 xxxx.x 0000 to 0000
+TRIACDelayTime at 0x004E 0002 xxxx.x 0000 to 0000
+TRIACDelayTimeBasic at 0x0050 0002 xxxx.x 0000 to 0000
+TRIACDelayTimeTemp at 0x0052 0002 xxxx.x 0000 to 0000
+TRIACDelayTemp at 0x0054 0002 xxxx.x 0000 to 0000
+MaxSpeedPulseNum at 0x0056 0002 xxxx.x 0000 to 0000
+SpeedFineControlValue at 0x0058 0002 xxxx.x 0000 to 0000
+SpeedFineControlJi at 0x005A 0002 xxxx.x 0000 to 0000
+Time_Ji at 0x007E 0001 xxxx.x 0000 to 0000
+T050mSJi at 0x007F 0001 xxxx.x 0000 to 0000
+WaitIOADTimeJi at 0x0080 0001 xxxx.x 0000 to 0000
+OverIOTimeJI at 0x0081 0001 xxxx.x 0000 to 0000
+Error at 0x005C 0002 xxxx.x 0000 to 0000
+Error1 at 0x005E 0002 xxxx.x 0000 to 0000
+Error2 at 0x0060 0002 xxxx.x 0000 to 0000
+Error3 at 0x0062 0002 xxxx.x 0000 to 0000
+Error4 at 0x0064 0002 xxxx.x 0000 to 0000
+Error5 at 0x0066 0002 xxxx.x 0000 to 0000
+KPErrorSum at 0x0068 0002 xxxx.x 0000 to 0000
+KIErrorSum at 0x006A 0002 xxxx.x 0000 to 0000
+KDErrorSum at 0x006C 0002 xxxx.x 0000 to 0000
+ErrorCalOut at 0x006E 0002 xxxx.x 0000 to 0000
+ErrorTemp at 0x0070 0002 xxxx.x 0000 to 0000
+IO_ValueTemp at 0x0072 0002 xxxx.x 0000 to 0000
+RxdData at 0x0082 0001 xxxx.x 0000 to 0000
+RxdDataNum at 0x0083 0001 xxxx.x 0000 to 0000
+RxdDataCal at 0x0084 0001 xxxx.x 0000 to 0000
+RxdLoopJi at 0x0085 0001 xxxx.x 0000 to 0000
+INDF0bits at 0x0180 0000 xxxx.x 0000 to 0000
+INDF0 at 0x0180 0000 xxxx.x 0000 to 0000
+INDF1bits at 0x0181 0000 xxxx.x 0000 to 0000
+INDF1 at 0x0181 0000 xxxx.x 0000 to 0000
+INDF2bits at 0x0182 0000 xxxx.x 0000 to 0000
+INDF2 at 0x0182 0000 xxxx.x 0000 to 0000
+HIBYTEbits at 0x0183 0000 xxxx.x 0000 to 0000
+HIBYTE at 0x0183 0000 xxxx.x 0000 to 0000
+FSR0bits at 0x0184 0000 xxxx.x 0000 to 0000
+FSR0 at 0x0184 0000 xxxx.x 0000 to 0000
+FSR1bits at 0x0185 0000 xxxx.x 0000 to 0000
+FSR1 at 0x0185 0000 xxxx.x 0000 to 0000
+PCLbits at 0x0186 0000 xxxx.x 0000 to 0000
+PCL at 0x0186 0000 xxxx.x 0000 to 0000
+PFLAGbits at 0x0187 0000 xxxx.x 0000 to 0000
+PFLAG at 0x0187 0000 xxxx.x 0000 to 0000
+MCRbits at 0x0188 0000 xxxx.x 0000 to 0000
+MCR at 0x0188 0000 xxxx.x 0000 to 0000
+INDF3bits at 0x0189 0000 xxxx.x 0000 to 0000
+INDF3 at 0x0189 0000 xxxx.x 0000 to 0000
+INTEbits at 0x018A 0000 xxxx.x 0000 to 0000
+INTE at 0x018A 0000 xxxx.x 0000 to 0000
+INTFbits at 0x018B 0000 xxxx.x 0000 to 0000
+INTF at 0x018B 0000 xxxx.x 0000 to 0000
+OSCMbits at 0x018C 0000 xxxx.x 0000 to 0000
+OSCM at 0x018C 0000 xxxx.x 0000 to 0000
+INTE1bits at 0x018D 0000 xxxx.x 0000 to 0000
+INTE1 at 0x018D 0000 xxxx.x 0000 to 0000
+INTF1bits at 0x018E 0000 xxxx.x 0000 to 0000
+INTF1 at 0x018E 0000 xxxx.x 0000 to 0000
+KBCRbits at 0x018F 0000 xxxx.x 0000 to 0000
+KBCR at 0x018F 0000 xxxx.x 0000 to 0000
+IOP0bits at 0x0190 0000 xxxx.x 0000 to 0000
+IOP0 at 0x0190 0000 xxxx.x 0000 to 0000
+OEP0bits at 0x0191 0000 xxxx.x 0000 to 0000
+OEP0 at 0x0191 0000 xxxx.x 0000 to 0000
+PUP0bits at 0x0192 0000 xxxx.x 0000 to 0000
+PUP0 at 0x0192 0000 xxxx.x 0000 to 0000
+PDP0bits at 0x0193 0000 xxxx.x 0000 to 0000
+PDP0 at 0x0193 0000 xxxx.x 0000 to 0000
+IOP1bits at 0x0194 0000 xxxx.x 0000 to 0000
+IOP1 at 0x0194 0000 xxxx.x 0000 to 0000
+OEP1bits at 0x0195 0000 xxxx.x 0000 to 0000
+OEP1 at 0x0195 0000 xxxx.x 0000 to 0000
+PUP1bits at 0x0196 0000 xxxx.x 0000 to 0000
+PUP1 at 0x0196 0000 xxxx.x 0000 to 0000
+PDP1bits at 0x0197 0000 xxxx.x 0000 to 0000
+PDP1 at 0x0197 0000 xxxx.x 0000 to 0000
+IOP2bits at 0x0198 0000 xxxx.x 0000 to 0000
+IOP2 at 0x0198 0000 xxxx.x 0000 to 0000
+OEP2bits at 0x0199 0000 xxxx.x 0000 to 0000
+OEP2 at 0x0199 0000 xxxx.x 0000 to 0000
+PUP2bits at 0x019A 0000 xxxx.x 0000 to 0000
+PUP2 at 0x019A 0000 xxxx.x 0000 to 0000
+PDP2bits at 0x019B 0000 xxxx.x 0000 to 0000
+PDP2 at 0x019B 0000 xxxx.x 0000 to 0000
+T0CRbits at 0x01A0 0000 xxxx.x 0000 to 0000
+T0CR at 0x01A0 0000 xxxx.x 0000 to 0000
+T0CNTbits at 0x01A1 0000 xxxx.x 0000 to 0000
+T0CNT at 0x01A1 0000 xxxx.x 0000 to 0000
+T0LOADbits at 0x01A2 0000 xxxx.x 0000 to 0000
+T0LOAD at 0x01A2 0000 xxxx.x 0000 to 0000
+T0DATAbits at 0x01A3 0000 xxxx.x 0000 to 0000
+T0DATA at 0x01A3 0000 xxxx.x 0000 to 0000
+T1CRbits at 0x01A8 0000 xxxx.x 0000 to 0000
+T1CR at 0x01A8 0000 xxxx.x 0000 to 0000
+T1CNTHbits at 0x01A9 0000 xxxx.x 0000 to 0000
+T1CNTH at 0x01A9 0000 xxxx.x 0000 to 0000
+T1CNTLbits at 0x01AA 0000 xxxx.x 0000 to 0000
+T1CNTL at 0x01AA 0000 xxxx.x 0000 to 0000
+T1LOADHbits at 0x01AB 0000 xxxx.x 0000 to 0000
+T1LOADH at 0x01AB 0000 xxxx.x 0000 to 0000
+T1LOADLbits at 0x01AC 0000 xxxx.x 0000 to 0000
+T1LOADL at 0x01AC 0000 xxxx.x 0000 to 0000
+T1DATAHbits at 0x01AD 0000 xxxx.x 0000 to 0000
+T1DATAH at 0x01AD 0000 xxxx.x 0000 to 0000
+T1DATALbits at 0x01AE 0000 xxxx.x 0000 to 0000
+T1DATAL at 0x01AE 0000 xxxx.x 0000 to 0000
+IICCRbits at 0x01B0 0000 xxxx.x 0000 to 0000
+IICCR at 0x01B0 0000 xxxx.x 0000 to 0000
+IICSRbits at 0x01B1 0000 xxxx.x 0000 to 0000
+IICSR at 0x01B1 0000 xxxx.x 0000 to 0000
+IICDRbits at 0x01B2 0000 xxxx.x 0000 to 0000
+IICDR at 0x01B2 0000 xxxx.x 0000 to 0000
+EECRbits at 0x01B4 0000 xxxx.x 0000 to 0000
+EECR at 0x01B4 0000 xxxx.x 0000 to 0000
+EEMASKbits at 0x01B5 0000 xxxx.x 0000 to 0000
+EEMASK at 0x01B5 0000 xxxx.x 0000 to 0000
+EEARbits at 0x01B6 0000 xxxx.x 0000 to 0000
+EEAR at 0x01B6 0000 xxxx.x 0000 to 0000
+EEDRbits at 0x01B7 0000 xxxx.x 0000 to 0000
+EEDR at 0x01B7 0000 xxxx.x 0000 to 0000
+ADCR0bits at 0x01B8 0000 xxxx.x 0000 to 0000
+ADCR0 at 0x01B8 0000 xxxx.x 0000 to 0000
+ADCR1bits at 0x01B9 0000 xxxx.x 0000 to 0000
+ADCR1 at 0x01B9 0000 xxxx.x 0000 to 0000
+ADRHbits at 0x01BA 0000 xxxx.x 0000 to 0000
+ADRH at 0x01BA 0000 xxxx.x 0000 to 0000
+ADRLbits at 0x01BB 0000 xxxx.x 0000 to 0000
+ADRL at 0x01BB 0000 xxxx.x 0000 to 0000
+ADIOS0bits at 0x01BC 0000 xxxx.x 0000 to 0000
+ADIOS0 at 0x01BC 0000 xxxx.x 0000 to 0000
+ADIOS1bits at 0x01BD 0000 xxxx.x 0000 to 0000
+ADIOS1 at 0x01BD 0000 xxxx.x 0000 to 0000
+OSADJCRbits at 0x01BE 0000 xxxx.x 0000 to 0000
+OSADJCR at 0x01BE 0001 xxxx.x 0000 to 0000
+T2CRbits at 0x01C0 0000 xxxx.x 0000 to 0000
+T2CR at 0x01C0 0000 xxxx.x 0000 to 0000
+T2CNTHbits at 0x01C1 0000 xxxx.x 0000 to 0000
+T2CNTH at 0x01C1 0000 xxxx.x 0000 to 0000
+T2CNTLbits at 0x01C2 0000 xxxx.x 0000 to 0000
+T2CNTL at 0x01C2 0000 xxxx.x 0000 to 0000
+T2LOADHbits at 0x01C3 0000 xxxx.x 0000 to 0000
+T2LOADH at 0x01C3 0000 xxxx.x 0000 to 0000
+T2LOADLbits at 0x01C4 0000 xxxx.x 0000 to 0000
+T2LOADL at 0x01C4 0000 xxxx.x 0000 to 0000
+T3CRbits at 0x01C5 0000 xxxx.x 0000 to 0000
+T3CR at 0x01C5 0000 xxxx.x 0000 to 0000
+T3CNTbits at 0x01C6 0000 xxxx.x 0000 to 0000
+T3CNT at 0x01C6 0000 xxxx.x 0000 to 0000
+T3LOADbits at 0x01C7 0000 xxxx.x 0000 to 0000
+T3LOAD at 0x01C7 0000 xxxx.x 0000 to 0000
+SCONbits at 0x01C8 0000 xxxx.x 0000 to 0000
+SCON at 0x01C8 0000 xxxx.x 0000 to 0000
+SBUFbits at 0x01C9 0000 xxxx.x 0000 to 0000
+SBUF at 0x01C9 0000 xxxx.x 0000 to 0000
+SADDRbits at 0x01CA 0000 xxxx.x 0000 to 0000
+SADDR at 0x01CA 0000 xxxx.x 0000 to 0000
+SADENbits at 0x01CB 0000 xxxx.x 0000 to 0000
+SADEN at 0x01CB 0000 xxxx.x 0000 to 0000
+CalTemp at 0x0000 0001  0000 to 0000
+VR_ADTemp at 0x0000 0001  0000 to 0000
+VREF at 0x0000 0001  0000 to 0000
+channel at 0x0000 0001  0000 to 0000
+i at 0x0000 0001  0000 to 0000
+TempADH at 0x0000 0001  0000 to 0000
+TempADL at 0x0000 0001  0000 to 0000
+middleval at 0x0000 0001  0000 to 0000
+AD_Low_Value at 0x0000 0001  0000 to 0000
+AD_High_Value at 0x0000 0001  0000 to 0000
+VREF at 0x0000 0001  0000 to 0000
+channel at 0x0000 0001  0000 to 0000
+i at 0x0000 0001  0000 to 0000
+TempADH at 0x0000 0001  0000 to 0000
+TempADL at 0x0000 0001  0000 to 0000
+middleval at 0x0000 0001  0000 to 0000
+Temp at 0x0000 0001  0000 to 0000
+jj at 0x0000 0001  0000 to 0000
